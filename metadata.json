@@ -1,0 +1,6 @@
+{
+  "name": "THE FLOWERS TOWN",
+  "description": "Luxury floral atelier in Lahore, Pakistan crafting editorial bouquets, romantic roses, and bespoke event arrangements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
